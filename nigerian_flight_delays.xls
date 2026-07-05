@@ -1,0 +1,501 @@
+Flight_ID,Airline,Origin,Destination,Route,Scheduled_Departure,Actual_Departure,Delay_Minutes,Delay_Cause,Flight_Duration_Min,Day_of_Week,Month,Is_Delayed
+NG1000,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-01-07 17:30,2025-01-07 18:01,31,Ground Handling,49,Tuesday,January,1
+NG1001,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-06-23 17:00,2025-06-23 18:15,75,Crew Scheduling,46,Monday,June,1
+NG1002,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-02-25 09:00,2025-02-25 10:43,103,Technical Fault,63,Tuesday,February,1
+NG1003,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-31 10:00,2025-05-31 11:37,97,Late Aircraft,53,Saturday,May,1
+NG1004,Dana Air,Abuja,Kano,Abuja-Kano,2025-02-09 09:30,2025-02-09 09:43,13,Late Aircraft,57,Sunday,February,0
+NG1005,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-03-30 15:30,2025-03-30 17:13,103,Late Aircraft,64,Sunday,March,1
+NG1006,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-04-07 07:30,2025-04-07 09:16,106,Technical Fault,66,Monday,April,1
+NG1007,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-30 07:00,2025-06-30 08:24,84,Late Aircraft,64,Monday,June,1
+NG1008,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-01-26 12:30,2025-01-26 13:28,58,ATC Restriction,61,Sunday,January,1
+NG1009,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-04-01 09:30,2025-04-01 11:23,113,Technical Fault,45,Tuesday,April,1
+NG1010,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-02-11 13:30,2025-02-11 14:04,34,ATC Restriction,62,Tuesday,February,1
+NG1011,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-01-15 09:00,2025-01-15 11:23,143,Crew Scheduling,53,Wednesday,January,1
+NG1012,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-05-26 20:30,2025-05-26 20:57,27,Ground Handling,65,Monday,May,1
+NG1013,United Nigeria,Lagos,Kano,Lagos-Kano,2025-02-06 10:00,2025-02-06 10:31,31,ATC Restriction,93,Thursday,February,1
+NG1014,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-04-20 20:30,2025-04-20 21:16,46,Ground Handling,49,Sunday,April,1
+NG1015,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-24 18:00,2025-01-24 20:03,123,Late Aircraft,60,Friday,January,1
+NG1016,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-06-02 07:30,2025-06-02 08:18,48,ATC Restriction,54,Monday,June,1
+NG1017,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-22 19:00,2025-05-22 20:27,87,Technical Fault,58,Thursday,May,1
+NG1018,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-03-10 18:30,2025-03-10 18:44,14,Weather,58,Monday,March,0
+NG1019,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-01 17:30,2025-01-01 18:34,64,Late Aircraft,43,Wednesday,January,1
+NG1020,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-06-13 14:00,2025-06-13 14:40,40,Ground Handling,40,Friday,June,1
+NG1021,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-06 06:00,2025-05-06 07:58,118,Crew Scheduling,64,Tuesday,May,1
+NG1022,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-03 20:00,2025-03-03 20:10,10,Ground Handling,55,Monday,March,0
+NG1023,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-05-17 18:00,2025-05-17 18:16,16,Ground Handling,55,Saturday,May,1
+NG1024,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-03-09 14:30,2025-03-09 14:57,27,ATC Restriction,61,Sunday,March,1
+NG1025,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-04-13 16:30,2025-04-13 17:26,56,ATC Restriction,59,Sunday,April,1
+NG1026,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-02-27 07:30,2025-02-27 08:29,59,ATC Restriction,57,Thursday,February,1
+NG1027,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-02 07:00,2025-01-02 07:29,29,Late Aircraft,56,Thursday,January,1
+NG1028,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-01-19 14:00,2025-01-19 14:35,35,ATC Restriction,55,Sunday,January,1
+NG1029,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-03 17:30,2025-02-03 18:01,31,Passenger Boarding,53,Monday,February,1
+NG1030,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-25 16:30,2025-01-25 17:15,45,Passenger Boarding,53,Saturday,January,1
+NG1031,Air Peace,Lagos,Kano,Lagos-Kano,2025-06-22 16:00,2025-06-22 16:07,7,Technical Fault,95,Sunday,June,0
+NG1032,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-03-05 09:00,2025-03-05 10:08,68,Crew Scheduling,44,Wednesday,March,1
+NG1033,Ibom Air,Lagos,Kano,Lagos-Kano,2025-03-13 13:00,2025-03-13 14:51,111,Late Aircraft,99,Thursday,March,1
+NG1034,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-01-26 06:00,2025-01-26 06:11,11,Passenger Boarding,47,Sunday,January,0
+NG1035,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-05 13:00,2025-05-05 14:50,110,Crew Scheduling,41,Monday,May,1
+NG1036,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-01 12:30,2025-01-01 14:28,118,Crew Scheduling,49,Wednesday,January,1
+NG1037,Overland Airways,Lagos,Kano,Lagos-Kano,2025-06-19 17:30,2025-06-19 17:49,19,Crew Scheduling,94,Thursday,June,1
+NG1038,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-29 17:00,2025-05-29 18:35,95,Crew Scheduling,41,Thursday,May,1
+NG1039,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-05-03 14:00,2025-05-03 14:07,7,ATC Restriction,52,Saturday,May,0
+NG1040,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-01-18 15:00,2025-01-18 16:26,86,Late Aircraft,52,Saturday,January,1
+NG1041,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-03-05 15:00,2025-03-05 16:19,79,Late Aircraft,63,Wednesday,March,1
+NG1042,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-05-25 14:30,2025-05-25 16:29,119,Crew Scheduling,51,Sunday,May,1
+NG1043,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-03-03 10:30,2025-03-03 10:46,16,Ground Handling,54,Monday,March,1
+NG1044,Dana Air,Lagos,Kano,Lagos-Kano,2025-01-19 06:30,2025-01-19 08:45,135,Late Aircraft,87,Sunday,January,1
+NG1045,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-10 10:00,2025-05-10 11:59,119,Crew Scheduling,57,Saturday,May,1
+NG1046,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-14 08:30,2025-03-14 11:42,192,Crew Scheduling,40,Friday,March,1
+NG1047,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-03-18 20:00,2025-03-18 22:00,120,Late Aircraft,53,Tuesday,March,1
+NG1048,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-05-22 08:30,2025-05-22 10:04,94,Late Aircraft,60,Thursday,May,1
+NG1049,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-10 13:30,2025-05-10 15:25,115,Late Aircraft,42,Saturday,May,1
+NG1050,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-03-12 06:00,2025-03-12 07:10,70,Technical Fault,53,Wednesday,March,1
+NG1051,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-22 17:30,2025-05-22 18:41,71,Late Aircraft,43,Thursday,May,1
+NG1052,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-05-20 06:30,2025-05-20 08:39,129,Late Aircraft,63,Tuesday,May,1
+NG1053,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-20 11:00,2025-03-20 12:55,115,Crew Scheduling,46,Thursday,March,1
+NG1054,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-06-20 07:30,2025-06-20 10:42,192,Crew Scheduling,49,Friday,June,1
+NG1055,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-15 20:30,2025-02-15 20:33,3,Crew Scheduling,50,Saturday,February,0
+NG1056,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-06-21 19:00,2025-06-21 19:34,34,Ground Handling,43,Saturday,June,1
+NG1057,Air Peace,Lagos,Kano,Lagos-Kano,2025-05-01 09:00,2025-05-01 11:33,153,Crew Scheduling,94,Thursday,May,1
+NG1058,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-02-27 06:00,2025-02-27 06:51,51,Passenger Boarding,48,Thursday,February,1
+NG1059,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-03-13 11:30,2025-03-13 12:56,86,Technical Fault,50,Thursday,March,1
+NG1060,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-03-08 08:30,2025-03-08 09:00,30,ATC Restriction,63,Saturday,March,1
+NG1061,Dana Air,Abuja,Kano,Abuja-Kano,2025-04-22 15:00,2025-04-22 15:49,49,ATC Restriction,51,Tuesday,April,1
+NG1062,Air Peace,Abuja,Kano,Abuja-Kano,2025-04-22 06:00,2025-04-22 06:46,46,Passenger Boarding,47,Tuesday,April,1
+NG1063,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-06-09 11:00,2025-06-09 12:32,92,Crew Scheduling,54,Monday,June,1
+NG1064,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-03-25 12:30,2025-03-25 13:40,70,Late Aircraft,51,Tuesday,March,1
+NG1065,United Nigeria,Lagos,Kano,Lagos-Kano,2025-06-23 17:00,2025-06-23 18:18,78,Technical Fault,94,Monday,June,1
+NG1066,Overland Airways,Lagos,Kano,Lagos-Kano,2025-01-01 10:30,2025-01-01 10:56,26,Technical Fault,95,Wednesday,January,1
+NG1067,United Nigeria,Lagos,Kano,Lagos-Kano,2025-04-24 16:00,2025-04-24 17:05,65,Crew Scheduling,90,Thursday,April,1
+NG1068,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-03-14 14:30,2025-03-14 15:17,47,Ground Handling,54,Friday,March,1
+NG1069,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-07 06:00,2025-02-07 07:50,110,Late Aircraft,54,Friday,February,1
+NG1070,Overland Airways,Lagos,Kano,Lagos-Kano,2025-02-19 17:30,2025-02-19 18:33,63,Crew Scheduling,92,Wednesday,February,1
+NG1071,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-28 18:30,2025-01-28 18:58,28,Crew Scheduling,54,Tuesday,January,1
+NG1072,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-03-05 20:00,2025-03-05 20:58,58,Ground Handling,64,Wednesday,March,1
+NG1073,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-05-24 15:30,2025-05-24 17:06,96,Crew Scheduling,58,Saturday,May,1
+NG1074,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-04-25 20:00,2025-04-25 22:12,132,Crew Scheduling,54,Friday,April,1
+NG1075,Ibom Air,Abuja,Kano,Abuja-Kano,2025-06-13 10:30,2025-06-13 12:07,97,Crew Scheduling,59,Friday,June,1
+NG1076,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-03-02 10:30,2025-03-02 11:10,40,ATC Restriction,52,Sunday,March,1
+NG1077,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-01 12:00,2025-03-01 13:30,90,Late Aircraft,42,Saturday,March,1
+NG1078,United Nigeria,Lagos,Kano,Lagos-Kano,2025-03-26 14:30,2025-03-26 15:23,53,Ground Handling,91,Wednesday,March,1
+NG1079,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-04-10 20:00,2025-04-10 21:49,109,Technical Fault,52,Thursday,April,1
+NG1080,Air Peace,Lagos,Kano,Lagos-Kano,2025-04-01 10:30,2025-04-01 12:19,109,Crew Scheduling,92,Tuesday,April,1
+NG1081,Ibom Air,Lagos,Kano,Lagos-Kano,2025-03-11 12:30,2025-03-11 12:33,3,Technical Fault,95,Tuesday,March,0
+NG1082,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-02-12 19:30,2025-02-12 21:27,117,Late Aircraft,45,Wednesday,February,1
+NG1083,Overland Airways,Lagos,Kano,Lagos-Kano,2025-05-25 16:00,2025-05-25 16:10,10,Ground Handling,98,Sunday,May,0
+NG1084,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-16 06:30,2025-02-16 07:58,88,Late Aircraft,54,Sunday,February,1
+NG1085,Dana Air,Abuja,Kano,Abuja-Kano,2025-04-08 10:30,2025-04-08 11:02,32,Ground Handling,60,Tuesday,April,1
+NG1086,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-01-14 11:00,2025-01-14 12:23,83,Late Aircraft,51,Tuesday,January,1
+NG1087,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-03-05 09:00,2025-03-05 10:19,79,Late Aircraft,47,Wednesday,March,1
+NG1088,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-21 07:00,2025-06-21 08:35,95,Crew Scheduling,45,Saturday,June,1
+NG1089,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-30 18:00,2025-01-30 18:39,39,Ground Handling,55,Thursday,January,1
+NG1090,Overland Airways,Abuja,Kano,Abuja-Kano,2025-06-23 20:30,2025-06-23 21:20,50,ATC Restriction,51,Monday,June,1
+NG1091,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-06-26 19:00,2025-06-26 19:13,13,Ground Handling,59,Thursday,June,0
+NG1092,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-01-31 18:00,2025-01-31 19:11,71,Crew Scheduling,51,Friday,January,1
+NG1093,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-06-15 11:00,2025-06-15 12:48,108,Crew Scheduling,65,Sunday,June,1
+NG1094,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-04-03 16:30,2025-04-03 18:00,90,Late Aircraft,63,Thursday,April,1
+NG1095,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-16 10:30,2025-06-16 11:29,59,Passenger Boarding,48,Monday,June,1
+NG1096,Ibom Air,Abuja,Kano,Abuja-Kano,2025-01-23 10:30,2025-01-23 11:01,31,Passenger Boarding,57,Thursday,January,1
+NG1097,Air Peace,Abuja,Kano,Abuja-Kano,2025-05-07 19:30,2025-05-07 19:53,23,Technical Fault,51,Wednesday,May,1
+NG1098,Dana Air,Abuja,Kano,Abuja-Kano,2025-03-29 10:30,2025-03-29 11:41,71,Late Aircraft,51,Saturday,March,1
+NG1099,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-04-15 13:00,2025-04-15 14:28,88,Crew Scheduling,65,Tuesday,April,1
+NG1100,Air Peace,Lagos,Kano,Lagos-Kano,2025-01-24 10:00,2025-01-24 11:23,83,Late Aircraft,94,Friday,January,1
+NG1101,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-04-05 13:30,2025-04-05 14:24,54,ATC Restriction,55,Saturday,April,1
+NG1102,United Nigeria,Abuja,Kano,Abuja-Kano,2025-03-11 10:30,2025-03-11 10:59,29,Late Aircraft,51,Tuesday,March,1
+NG1103,Air Peace,Abuja,Kano,Abuja-Kano,2025-05-18 18:00,2025-05-18 18:24,24,Crew Scheduling,60,Sunday,May,1
+NG1104,Overland Airways,Abuja,Kano,Abuja-Kano,2025-05-15 15:30,2025-05-15 15:42,12,Passenger Boarding,51,Thursday,May,0
+NG1105,Ibom Air,Abuja,Kano,Abuja-Kano,2025-04-03 08:30,2025-04-03 08:31,1,Ground Handling,49,Thursday,April,0
+NG1106,Air Peace,Abuja,Kano,Abuja-Kano,2025-01-14 14:30,2025-01-14 15:59,89,Late Aircraft,60,Tuesday,January,1
+NG1107,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-05-27 10:30,2025-05-27 11:31,61,Crew Scheduling,60,Tuesday,May,1
+NG1108,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-06 19:30,2025-03-06 19:44,14,Passenger Boarding,42,Thursday,March,0
+NG1109,United Nigeria,Lagos,Kano,Lagos-Kano,2025-01-19 15:00,2025-01-19 15:19,19,Crew Scheduling,94,Sunday,January,1
+NG1110,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-01-31 14:30,2025-01-31 16:16,106,Technical Fault,57,Friday,January,1
+NG1111,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-04-08 13:30,2025-04-08 14:08,38,ATC Restriction,53,Tuesday,April,1
+NG1112,Overland Airways,Abuja,Kano,Abuja-Kano,2025-06-08 06:00,2025-06-08 07:37,97,Late Aircraft,51,Sunday,June,1
+NG1113,Air Peace,Abuja,Kano,Abuja-Kano,2025-02-10 09:00,2025-02-10 10:10,70,Late Aircraft,50,Monday,February,1
+NG1114,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-04-26 17:30,2025-04-26 18:07,37,Ground Handling,57,Saturday,April,1
+NG1115,Dana Air,Abuja,Kano,Abuja-Kano,2025-06-29 19:30,2025-06-29 19:39,9,Ground Handling,52,Sunday,June,0
+NG1116,Overland Airways,Abuja,Kano,Abuja-Kano,2025-06-19 18:00,2025-06-19 18:54,54,Ground Handling,52,Thursday,June,1
+NG1117,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-03-10 19:00,2025-03-10 19:09,9,Late Aircraft,50,Monday,March,0
+NG1118,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-06-02 17:30,2025-06-02 18:26,56,Ground Handling,54,Monday,June,1
+NG1119,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-06-29 12:30,2025-06-29 13:34,64,Technical Fault,60,Sunday,June,1
+NG1120,Air Peace,Lagos,Kano,Lagos-Kano,2025-06-03 06:30,2025-06-03 08:44,134,Technical Fault,93,Tuesday,June,1
+NG1121,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-02-28 16:00,2025-02-28 18:08,128,Crew Scheduling,51,Friday,February,1
+NG1122,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-05-01 14:30,2025-05-01 16:27,117,Crew Scheduling,45,Thursday,May,1
+NG1123,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-12 19:30,2025-06-12 19:41,11,Technical Fault,66,Thursday,June,0
+NG1124,Dana Air,Lagos,Kano,Lagos-Kano,2025-03-24 16:00,2025-03-24 17:49,109,Late Aircraft,95,Monday,March,1
+NG1125,United Nigeria,Lagos,Kano,Lagos-Kano,2025-03-15 16:30,2025-03-15 18:14,104,Technical Fault,86,Saturday,March,1
+NG1126,Air Peace,Lagos,Kano,Lagos-Kano,2025-03-22 10:30,2025-03-22 10:44,14,Passenger Boarding,97,Saturday,March,0
+NG1127,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-01-01 16:30,2025-01-01 17:22,52,Ground Handling,46,Wednesday,January,1
+NG1128,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-09 18:30,2025-06-09 19:50,80,Crew Scheduling,56,Monday,June,1
+NG1129,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-21 08:30,2025-05-21 10:17,107,Late Aircraft,40,Wednesday,May,1
+NG1130,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-03-03 17:00,2025-03-03 17:39,39,ATC Restriction,45,Monday,March,1
+NG1131,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-24 09:00,2025-01-24 10:39,99,Late Aircraft,59,Friday,January,1
+NG1132,Dana Air,Lagos,Kano,Lagos-Kano,2025-05-11 17:30,2025-05-11 18:23,53,Passenger Boarding,100,Sunday,May,1
+NG1133,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-22 08:30,2025-05-22 09:52,82,Technical Fault,44,Thursday,May,1
+NG1134,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-03-12 18:30,2025-03-12 19:13,43,ATC Restriction,48,Wednesday,March,1
+NG1135,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-03-14 17:30,2025-03-14 19:45,135,Technical Fault,55,Friday,March,1
+NG1136,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-04-25 14:30,2025-04-25 15:34,64,Technical Fault,52,Friday,April,1
+NG1137,Dana Air,Lagos,Kano,Lagos-Kano,2025-02-18 17:00,2025-02-18 18:13,73,Crew Scheduling,92,Tuesday,February,1
+NG1138,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-01-12 11:30,2025-01-12 13:00,90,Crew Scheduling,52,Sunday,January,1
+NG1139,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-05-07 06:00,2025-05-07 08:01,121,Crew Scheduling,48,Wednesday,May,1
+NG1140,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-01-26 14:30,2025-01-26 14:31,1,Ground Handling,44,Sunday,January,0
+NG1141,Ibom Air,Lagos,Kano,Lagos-Kano,2025-01-20 13:30,2025-01-20 14:13,43,ATC Restriction,97,Monday,January,1
+NG1142,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-03-26 19:30,2025-03-26 20:10,40,ATC Restriction,60,Wednesday,March,1
+NG1143,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-01-10 15:00,2025-01-10 16:00,60,ATC Restriction,49,Friday,January,1
+NG1144,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-04-22 07:00,2025-04-22 08:26,86,Technical Fault,49,Tuesday,April,1
+NG1145,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-03-25 18:00,2025-03-25 18:37,37,Passenger Boarding,61,Tuesday,March,1
+NG1146,Ibom Air,Lagos,Kano,Lagos-Kano,2025-03-04 14:30,2025-03-04 15:42,72,Technical Fault,90,Tuesday,March,1
+NG1147,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-21 15:30,2025-01-21 16:49,79,Technical Fault,47,Tuesday,January,1
+NG1148,Overland Airways,Lagos,Kano,Lagos-Kano,2025-02-06 09:30,2025-02-06 11:27,117,Crew Scheduling,93,Thursday,February,1
+NG1149,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-04-30 20:30,2025-04-30 21:56,86,Technical Fault,50,Wednesday,April,1
+NG1150,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-03-30 15:30,2025-03-30 16:51,81,Crew Scheduling,58,Sunday,March,1
+NG1151,Dana Air,Lagos,Kano,Lagos-Kano,2025-02-20 12:30,2025-02-20 12:43,13,Crew Scheduling,97,Thursday,February,0
+NG1152,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-28 10:30,2025-05-28 10:32,2,Passenger Boarding,67,Wednesday,May,0
+NG1153,Air Peace,Abuja,Kano,Abuja-Kano,2025-05-25 19:00,2025-05-25 20:56,116,Technical Fault,60,Sunday,May,1
+NG1154,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-02-28 15:30,2025-02-28 16:28,58,Ground Handling,48,Friday,February,1
+NG1155,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-06-10 07:00,2025-06-10 08:27,87,Late Aircraft,56,Tuesday,June,1
+NG1156,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-01-24 20:30,2025-01-24 21:44,74,Crew Scheduling,50,Friday,January,1
+NG1157,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-19 20:30,2025-05-19 21:37,67,Technical Fault,48,Monday,May,1
+NG1158,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-03-07 20:30,2025-03-07 22:32,122,Technical Fault,50,Friday,March,1
+NG1159,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-04-30 07:00,2025-04-30 08:36,96,Late Aircraft,52,Wednesday,April,1
+NG1160,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-04-04 07:30,2025-04-04 07:49,19,ATC Restriction,43,Friday,April,1
+NG1161,Dana Air,Lagos,Kano,Lagos-Kano,2025-06-22 17:30,2025-06-22 18:44,74,Crew Scheduling,96,Sunday,June,1
+NG1162,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-05-01 06:30,2025-05-01 09:26,176,Late Aircraft,52,Thursday,May,1
+NG1163,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-06-29 10:30,2025-06-29 10:44,14,Crew Scheduling,46,Sunday,June,0
+NG1164,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-05-07 07:00,2025-05-07 08:24,84,Late Aircraft,62,Wednesday,May,1
+NG1165,Dana Air,Lagos,Kano,Lagos-Kano,2025-06-21 17:30,2025-06-21 18:45,75,Technical Fault,89,Saturday,June,1
+NG1166,Air Peace,Lagos,Kano,Lagos-Kano,2025-05-06 15:30,2025-05-06 17:30,120,Crew Scheduling,86,Tuesday,May,1
+NG1167,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-02-25 13:30,2025-02-25 14:00,30,Passenger Boarding,56,Tuesday,February,1
+NG1168,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-05-20 20:30,2025-05-20 20:37,7,Technical Fault,58,Tuesday,May,0
+NG1169,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-04-27 07:00,2025-04-27 09:22,142,Technical Fault,40,Sunday,April,1
+NG1170,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-03-04 08:00,2025-03-04 09:03,63,Late Aircraft,56,Tuesday,March,1
+NG1171,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-03-26 18:00,2025-03-26 19:40,100,Technical Fault,40,Wednesday,March,1
+NG1172,Ibom Air,Abuja,Kano,Abuja-Kano,2025-02-03 14:30,2025-02-03 16:12,102,Late Aircraft,48,Monday,February,1
+NG1173,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-02-03 06:30,2025-02-03 08:46,136,Technical Fault,55,Monday,February,1
+NG1174,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-03-09 06:00,2025-03-09 08:20,140,Technical Fault,53,Sunday,March,1
+NG1175,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-05-02 13:30,2025-05-02 15:03,93,Late Aircraft,59,Friday,May,1
+NG1176,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-07 06:30,2025-06-07 07:28,58,ATC Restriction,55,Saturday,June,1
+NG1177,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-04-13 12:00,2025-04-13 13:02,62,Technical Fault,64,Sunday,April,1
+NG1178,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-03-24 15:00,2025-03-24 15:08,8,Crew Scheduling,58,Monday,March,0
+NG1179,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-21 17:30,2025-05-21 18:18,48,ATC Restriction,64,Wednesday,May,1
+NG1180,Overland Airways,Lagos,Kano,Lagos-Kano,2025-06-04 12:00,2025-06-04 13:41,101,Technical Fault,88,Wednesday,June,1
+NG1181,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-02-25 12:30,2025-02-25 14:23,113,Late Aircraft,53,Tuesday,February,1
+NG1182,United Nigeria,Abuja,Kano,Abuja-Kano,2025-04-13 12:00,2025-04-13 12:40,40,Passenger Boarding,55,Sunday,April,1
+NG1183,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-04-06 08:30,2025-04-06 09:03,33,Ground Handling,47,Sunday,April,1
+NG1184,Air Peace,Lagos,Kano,Lagos-Kano,2025-04-06 18:00,2025-04-06 19:11,71,Late Aircraft,95,Sunday,April,1
+NG1185,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-04-16 11:30,2025-04-16 13:21,111,Technical Fault,46,Wednesday,April,1
+NG1186,Overland Airways,Abuja,Kano,Abuja-Kano,2025-03-21 11:00,2025-03-21 12:39,99,Late Aircraft,49,Friday,March,1
+NG1187,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-02-27 19:00,2025-02-27 19:44,44,ATC Restriction,56,Thursday,February,1
+NG1188,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-05-27 09:30,2025-05-27 12:13,163,Technical Fault,50,Tuesday,May,1
+NG1189,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-08 08:30,2025-01-08 09:59,89,Crew Scheduling,65,Wednesday,January,1
+NG1190,Air Peace,Abuja,Kano,Abuja-Kano,2025-02-16 19:00,2025-02-16 20:12,72,Technical Fault,57,Sunday,February,1
+NG1191,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-06-12 06:00,2025-06-12 08:28,148,Late Aircraft,62,Thursday,June,1
+NG1192,United Nigeria,Lagos,Kano,Lagos-Kano,2025-03-29 08:30,2025-03-29 09:49,79,Technical Fault,87,Saturday,March,1
+NG1193,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-02-10 18:00,2025-02-10 19:26,86,Late Aircraft,58,Monday,February,1
+NG1194,United Nigeria,Lagos,Kano,Lagos-Kano,2025-05-05 15:30,2025-05-05 16:23,53,Passenger Boarding,91,Monday,May,1
+NG1195,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-01-30 11:30,2025-01-30 11:44,14,Weather,55,Thursday,January,0
+NG1196,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-12 09:30,2025-01-12 10:46,76,Late Aircraft,55,Sunday,January,1
+NG1197,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-24 18:00,2025-02-24 19:37,97,Crew Scheduling,49,Monday,February,1
+NG1198,Air Peace,Abuja,Kano,Abuja-Kano,2025-01-02 13:30,2025-01-02 13:52,22,Crew Scheduling,57,Thursday,January,1
+NG1199,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-09 14:30,2025-05-09 15:01,31,ATC Restriction,56,Friday,May,1
+NG1200,Air Peace,Lagos,Kano,Lagos-Kano,2025-04-28 20:00,2025-04-28 21:50,110,Crew Scheduling,98,Monday,April,1
+NG1201,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-13 12:30,2025-06-13 13:06,36,Ground Handling,65,Friday,June,1
+NG1202,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-04-28 19:30,2025-04-28 19:41,11,Technical Fault,43,Monday,April,0
+NG1203,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-31 12:00,2025-05-31 12:50,50,Passenger Boarding,50,Saturday,May,1
+NG1204,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-13 07:00,2025-02-13 08:59,119,Late Aircraft,51,Thursday,February,1
+NG1205,Ibom Air,Abuja,Kano,Abuja-Kano,2025-03-02 07:00,2025-03-02 07:32,32,Ground Handling,50,Sunday,March,1
+NG1206,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-17 07:00,2025-06-17 08:38,98,Technical Fault,70,Tuesday,June,1
+NG1207,Overland Airways,Lagos,Kano,Lagos-Kano,2025-05-29 13:30,2025-05-29 15:20,110,Technical Fault,95,Thursday,May,1
+NG1208,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-18 13:30,2025-01-18 14:50,80,Crew Scheduling,48,Saturday,January,1
+NG1209,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-04-01 14:00,2025-04-01 14:39,39,Passenger Boarding,69,Tuesday,April,1
+NG1210,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-04-05 19:30,2025-04-05 19:39,9,Ground Handling,52,Saturday,April,0
+NG1211,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-10 12:30,2025-05-10 13:44,74,Technical Fault,56,Saturday,May,1
+NG1212,Overland Airways,Lagos,Kano,Lagos-Kano,2025-06-16 09:30,2025-06-16 11:37,127,Technical Fault,89,Monday,June,1
+NG1213,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-01-27 18:30,2025-01-27 20:01,91,Late Aircraft,55,Monday,January,1
+NG1214,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-04-23 13:00,2025-04-23 13:46,46,Passenger Boarding,59,Wednesday,April,1
+NG1215,United Nigeria,Lagos,Kano,Lagos-Kano,2025-03-28 16:00,2025-03-28 18:11,131,Technical Fault,95,Friday,March,1
+NG1216,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-01-25 14:30,2025-01-25 15:06,36,Passenger Boarding,54,Saturday,January,1
+NG1217,Air Peace,Abuja,Kano,Abuja-Kano,2025-05-30 16:00,2025-05-30 18:18,138,Crew Scheduling,57,Friday,May,1
+NG1218,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-22 10:30,2025-01-22 11:52,82,Crew Scheduling,44,Wednesday,January,1
+NG1219,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-01-24 16:30,2025-01-24 17:56,86,Late Aircraft,56,Friday,January,1
+NG1220,Ibom Air,Abuja,Kano,Abuja-Kano,2025-02-24 11:30,2025-02-24 11:54,24,Crew Scheduling,49,Monday,February,1
+NG1221,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-17 19:00,2025-03-17 20:04,64,Technical Fault,41,Monday,March,1
+NG1222,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-06-08 08:30,2025-06-08 09:19,49,Ground Handling,50,Sunday,June,1
+NG1223,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-01-12 12:30,2025-01-12 13:56,86,Technical Fault,52,Sunday,January,1
+NG1224,Overland Airways,Lagos,Kano,Lagos-Kano,2025-03-14 18:30,2025-03-14 19:26,56,Ground Handling,94,Friday,March,1
+NG1225,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-02-19 11:30,2025-02-19 12:29,59,Passenger Boarding,52,Wednesday,February,1
+NG1226,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-04-18 08:00,2025-04-18 10:11,131,Late Aircraft,63,Friday,April,1
+NG1227,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-04-06 14:00,2025-04-06 15:31,91,Technical Fault,53,Sunday,April,1
+NG1228,Air Peace,Abuja,Kano,Abuja-Kano,2025-02-11 10:30,2025-02-11 12:25,115,Technical Fault,49,Tuesday,February,1
+NG1229,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-01-24 20:00,2025-01-24 22:08,128,Crew Scheduling,40,Friday,January,1
+NG1230,Air Peace,Lagos,Kano,Lagos-Kano,2025-04-12 14:30,2025-04-12 15:00,30,Technical Fault,87,Saturday,April,1
+NG1231,Ibom Air,Abuja,Kano,Abuja-Kano,2025-01-08 11:00,2025-01-08 12:47,107,Technical Fault,55,Wednesday,January,1
+NG1232,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-02-05 06:30,2025-02-05 08:27,117,Crew Scheduling,44,Wednesday,February,1
+NG1233,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-04-25 15:00,2025-04-25 17:07,127,Late Aircraft,48,Friday,April,1
+NG1234,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-21 17:30,2025-05-21 17:44,14,Passenger Boarding,49,Wednesday,May,0
+NG1235,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-01 06:00,2025-02-01 07:53,113,Technical Fault,54,Saturday,February,1
+NG1236,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-05-08 15:00,2025-05-08 16:20,80,Technical Fault,57,Thursday,May,1
+NG1237,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-03-16 12:00,2025-03-16 13:18,78,Crew Scheduling,52,Sunday,March,1
+NG1238,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-02-17 16:00,2025-02-17 17:07,67,Crew Scheduling,57,Monday,February,1
+NG1239,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-10 18:00,2025-05-10 18:49,49,Passenger Boarding,56,Saturday,May,1
+NG1240,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-04-06 10:00,2025-04-06 10:45,45,Ground Handling,56,Sunday,April,1
+NG1241,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-29 17:30,2025-05-29 17:47,17,Late Aircraft,51,Thursday,May,1
+NG1242,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-14 08:30,2025-06-14 09:59,89,Crew Scheduling,60,Saturday,June,1
+NG1243,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-01-17 17:30,2025-01-17 17:53,23,Crew Scheduling,41,Friday,January,1
+NG1244,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-01-11 11:30,2025-01-11 12:35,65,Crew Scheduling,55,Saturday,January,1
+NG1245,Air Peace,Abuja,Kano,Abuja-Kano,2025-06-15 09:30,2025-06-15 10:15,45,Ground Handling,55,Sunday,June,1
+NG1246,Air Peace,Abuja,Kano,Abuja-Kano,2025-04-05 12:30,2025-04-05 14:05,95,Crew Scheduling,57,Saturday,April,1
+NG1247,Ibom Air,Abuja,Kano,Abuja-Kano,2025-05-08 17:30,2025-05-08 18:17,47,ATC Restriction,53,Thursday,May,1
+NG1248,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-04-19 07:30,2025-04-19 08:47,77,Late Aircraft,49,Saturday,April,1
+NG1249,Air Peace,Abuja,Kano,Abuja-Kano,2025-01-21 11:30,2025-01-21 12:09,39,Passenger Boarding,58,Tuesday,January,1
+NG1250,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-31 13:00,2025-03-31 14:33,93,Crew Scheduling,53,Monday,March,1
+NG1251,Air Peace,Abuja,Kano,Abuja-Kano,2025-01-20 16:30,2025-01-20 17:16,46,ATC Restriction,50,Monday,January,1
+NG1252,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-06-05 16:30,2025-06-05 16:34,4,Crew Scheduling,52,Thursday,June,0
+NG1253,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-04-03 12:00,2025-04-03 13:17,77,Late Aircraft,54,Thursday,April,1
+NG1254,Dana Air,Abuja,Kano,Abuja-Kano,2025-04-24 18:00,2025-04-24 19:13,73,Late Aircraft,56,Thursday,April,1
+NG1255,Dana Air,Lagos,Kano,Lagos-Kano,2025-06-16 10:00,2025-06-16 10:14,14,Late Aircraft,90,Monday,June,0
+NG1256,Overland Airways,Lagos,Kano,Lagos-Kano,2025-04-10 20:00,2025-04-10 20:33,33,Passenger Boarding,99,Thursday,April,1
+NG1257,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-15 17:30,2025-03-15 17:55,25,Late Aircraft,44,Saturday,March,1
+NG1258,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-04-26 08:30,2025-04-26 08:41,11,Passenger Boarding,50,Saturday,April,0
+NG1259,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-01-17 14:30,2025-01-17 16:43,133,Late Aircraft,50,Friday,January,1
+NG1260,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-05-11 09:00,2025-05-11 09:25,25,Passenger Boarding,44,Sunday,May,1
+NG1261,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-07 11:30,2025-01-07 12:29,59,ATC Restriction,44,Tuesday,January,1
+NG1262,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-17 10:30,2025-01-17 12:34,124,Crew Scheduling,68,Friday,January,1
+NG1263,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-05-28 07:00,2025-05-28 07:40,40,ATC Restriction,42,Wednesday,May,1
+NG1264,United Nigeria,Lagos,Kano,Lagos-Kano,2025-06-24 14:30,2025-06-24 14:46,16,Passenger Boarding,90,Tuesday,June,1
+NG1265,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-04-21 14:00,2025-04-21 15:46,106,Late Aircraft,44,Monday,April,1
+NG1266,Ibom Air,Abuja,Kano,Abuja-Kano,2025-02-11 11:00,2025-02-11 11:44,44,ATC Restriction,54,Tuesday,February,1
+NG1267,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-03-06 09:30,2025-03-06 09:46,16,Ground Handling,49,Thursday,March,1
+NG1268,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-24 14:00,2025-01-24 15:55,115,Technical Fault,59,Friday,January,1
+NG1269,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-04 11:00,2025-06-04 12:45,105,Late Aircraft,42,Wednesday,June,1
+NG1270,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-03-09 16:00,2025-03-09 17:38,98,Technical Fault,63,Sunday,March,1
+NG1271,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-08 20:30,2025-05-08 21:52,82,Crew Scheduling,70,Thursday,May,1
+NG1272,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-18 13:00,2025-03-18 14:28,88,Late Aircraft,45,Tuesday,March,1
+NG1273,United Nigeria,Lagos,Kano,Lagos-Kano,2025-05-04 13:00,2025-05-04 13:43,43,ATC Restriction,89,Sunday,May,1
+NG1274,Dana Air,Abuja,Kano,Abuja-Kano,2025-03-30 12:00,2025-03-30 13:37,97,Crew Scheduling,48,Sunday,March,1
+NG1275,Ibom Air,Abuja,Kano,Abuja-Kano,2025-04-30 07:30,2025-04-30 08:27,57,Ground Handling,49,Wednesday,April,1
+NG1276,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-03-16 12:30,2025-03-16 13:01,31,Ground Handling,60,Sunday,March,1
+NG1277,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-02-18 18:00,2025-02-18 19:03,63,Technical Fault,69,Tuesday,February,1
+NG1278,Dana Air,Lagos,Kano,Lagos-Kano,2025-05-08 06:00,2025-05-08 08:45,165,Technical Fault,99,Thursday,May,1
+NG1279,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-30 11:00,2025-05-30 11:25,25,Technical Fault,55,Friday,May,1
+NG1280,Overland Airways,Abuja,Kano,Abuja-Kano,2025-01-03 19:00,2025-01-03 20:09,69,Crew Scheduling,56,Friday,January,1
+NG1281,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-04-04 06:30,2025-04-04 07:04,34,ATC Restriction,46,Friday,April,1
+NG1282,Overland Airways,Abuja,Kano,Abuja-Kano,2025-03-15 07:30,2025-03-15 08:34,64,Crew Scheduling,53,Saturday,March,1
+NG1283,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-06-24 15:00,2025-06-24 15:16,16,Late Aircraft,52,Tuesday,June,1
+NG1284,Dana Air,Abuja,Kano,Abuja-Kano,2025-05-23 11:00,2025-05-23 11:54,54,ATC Restriction,57,Friday,May,1
+NG1285,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-12 06:00,2025-01-12 07:31,91,Crew Scheduling,70,Sunday,January,1
+NG1286,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-02-08 15:00,2025-02-08 15:41,41,ATC Restriction,65,Saturday,February,1
+NG1287,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-07 17:30,2025-06-07 18:45,75,Crew Scheduling,55,Saturday,June,1
+NG1288,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-03-18 13:00,2025-03-18 13:47,47,Passenger Boarding,48,Tuesday,March,1
+NG1289,Overland Airways,Lagos,Kano,Lagos-Kano,2025-03-20 18:00,2025-03-20 19:16,76,Crew Scheduling,93,Thursday,March,1
+NG1290,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-05-28 09:00,2025-05-28 11:04,124,Late Aircraft,57,Wednesday,May,1
+NG1291,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-09 15:00,2025-01-09 15:24,24,Late Aircraft,54,Thursday,January,1
+NG1292,United Nigeria,Abuja,Kano,Abuja-Kano,2025-02-08 12:00,2025-02-08 12:52,52,ATC Restriction,60,Saturday,February,1
+NG1293,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-06-30 08:00,2025-06-30 09:11,71,Crew Scheduling,55,Monday,June,1
+NG1294,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-03-22 08:30,2025-03-22 10:26,116,Technical Fault,65,Saturday,March,1
+NG1295,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-23 18:30,2025-06-23 19:48,78,Crew Scheduling,61,Monday,June,1
+NG1296,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-23 10:00,2025-05-23 12:19,139,Crew Scheduling,46,Friday,May,1
+NG1297,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-03-23 13:30,2025-03-23 14:41,71,Technical Fault,53,Sunday,March,1
+NG1298,Air Peace,Abuja,Kano,Abuja-Kano,2025-05-27 16:30,2025-05-27 18:24,114,Crew Scheduling,56,Tuesday,May,1
+NG1299,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-03-16 06:30,2025-03-16 08:01,91,Late Aircraft,51,Sunday,March,1
+NG1300,Dana Air,Lagos,Kano,Lagos-Kano,2025-05-03 09:00,2025-05-03 11:39,159,Crew Scheduling,93,Saturday,May,1
+NG1301,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-07 17:00,2025-06-07 17:31,31,Ground Handling,47,Saturday,June,1
+NG1302,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-01-14 07:30,2025-01-14 09:02,92,Late Aircraft,49,Tuesday,January,1
+NG1303,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-02-10 12:30,2025-02-10 13:31,61,Technical Fault,56,Monday,February,1
+NG1304,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-03-24 10:00,2025-03-24 11:56,116,Late Aircraft,47,Monday,March,1
+NG1305,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-02-14 12:00,2025-02-14 14:38,158,Late Aircraft,67,Friday,February,1
+NG1306,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-02-17 20:30,2025-02-17 22:22,112,Late Aircraft,40,Monday,February,1
+NG1307,Overland Airways,Abuja,Kano,Abuja-Kano,2025-06-04 07:30,2025-06-04 08:06,36,Passenger Boarding,60,Wednesday,June,1
+NG1308,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-04-30 10:00,2025-04-30 11:43,103,Late Aircraft,50,Wednesday,April,1
+NG1309,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-15 10:00,2025-06-15 10:01,1,Ground Handling,50,Sunday,June,0
+NG1310,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-05-26 16:00,2025-05-26 16:22,22,ATC Restriction,52,Monday,May,1
+NG1311,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-05-12 11:00,2025-05-12 11:51,51,ATC Restriction,43,Monday,May,1
+NG1312,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-03 11:00,2025-05-03 11:00,0,Weather,52,Saturday,May,0
+NG1313,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-10 11:30,2025-03-10 12:44,74,Technical Fault,40,Monday,March,1
+NG1314,Dana Air,Abuja,Kano,Abuja-Kano,2025-06-27 09:00,2025-06-27 10:38,98,Crew Scheduling,54,Friday,June,1
+NG1315,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-25 14:30,2025-06-25 15:58,88,Late Aircraft,49,Wednesday,June,1
+NG1316,Overland Airways,Abuja,Kano,Abuja-Kano,2025-02-26 09:00,2025-02-26 10:01,61,Late Aircraft,59,Wednesday,February,1
+NG1317,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-04-06 12:30,2025-04-06 14:06,96,Technical Fault,51,Sunday,April,1
+NG1318,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-06-24 18:00,2025-06-24 19:07,67,Crew Scheduling,51,Tuesday,June,1
+NG1319,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-01-29 06:00,2025-01-29 08:07,127,Late Aircraft,55,Wednesday,January,1
+NG1320,Overland Airways,Abuja,Kano,Abuja-Kano,2025-04-24 07:00,2025-04-24 08:31,91,Technical Fault,60,Thursday,April,1
+NG1321,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-04-25 18:00,2025-04-25 19:12,72,Technical Fault,63,Friday,April,1
+NG1322,Overland Airways,Lagos,Kano,Lagos-Kano,2025-01-15 14:30,2025-01-15 15:56,86,Crew Scheduling,85,Wednesday,January,1
+NG1323,Dana Air,Lagos,Kano,Lagos-Kano,2025-01-01 17:00,2025-01-01 18:14,74,Late Aircraft,86,Wednesday,January,1
+NG1324,Dana Air,Lagos,Kano,Lagos-Kano,2025-06-29 07:00,2025-06-29 09:23,143,Crew Scheduling,86,Sunday,June,1
+NG1325,United Nigeria,Abuja,Kano,Abuja-Kano,2025-02-16 18:00,2025-02-16 19:38,98,Technical Fault,58,Sunday,February,1
+NG1326,United Nigeria,Abuja,Kano,Abuja-Kano,2025-04-25 19:30,2025-04-25 20:30,60,ATC Restriction,49,Friday,April,1
+NG1327,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-01-31 08:30,2025-01-31 10:38,128,Late Aircraft,45,Friday,January,1
+NG1328,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-03-18 13:30,2025-03-18 14:38,68,Crew Scheduling,47,Tuesday,March,1
+NG1329,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-30 08:30,2025-03-30 09:21,51,Ground Handling,53,Sunday,March,1
+NG1330,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-03-03 09:00,2025-03-03 09:12,12,ATC Restriction,56,Monday,March,0
+NG1331,Overland Airways,Lagos,Kano,Lagos-Kano,2025-06-22 17:00,2025-06-22 17:31,31,ATC Restriction,86,Sunday,June,1
+NG1332,United Nigeria,Lagos,Kano,Lagos-Kano,2025-03-01 14:00,2025-03-01 15:36,96,Late Aircraft,89,Saturday,March,1
+NG1333,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-03-01 19:30,2025-03-01 20:43,73,Technical Fault,65,Saturday,March,1
+NG1334,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-06 16:00,2025-02-06 16:52,52,Passenger Boarding,48,Thursday,February,1
+NG1335,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-06-01 20:00,2025-06-01 21:20,80,Technical Fault,63,Sunday,June,1
+NG1336,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-13 11:30,2025-01-13 13:10,100,Technical Fault,65,Monday,January,1
+NG1337,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-04-15 08:30,2025-04-15 09:49,79,Technical Fault,60,Tuesday,April,1
+NG1338,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-18 19:00,2025-03-18 20:43,103,Crew Scheduling,41,Tuesday,March,1
+NG1339,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-04-17 14:00,2025-04-17 14:49,49,Ground Handling,63,Thursday,April,1
+NG1340,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-15 07:30,2025-06-15 10:01,151,Late Aircraft,46,Sunday,June,1
+NG1341,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-04-07 16:00,2025-04-07 17:51,111,Late Aircraft,56,Monday,April,1
+NG1342,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-06-21 14:00,2025-06-21 15:01,61,Late Aircraft,50,Saturday,June,1
+NG1343,Air Peace,Abuja,Kano,Abuja-Kano,2025-02-24 20:00,2025-02-24 21:34,94,Late Aircraft,60,Monday,February,1
+NG1344,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-30 09:30,2025-06-30 12:02,152,Technical Fault,50,Monday,June,1
+NG1345,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-04-08 13:30,2025-04-08 14:09,39,Passenger Boarding,51,Tuesday,April,1
+NG1346,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-04-30 07:30,2025-04-30 09:07,97,Crew Scheduling,61,Wednesday,April,1
+NG1347,Dana Air,Abuja,Kano,Abuja-Kano,2025-04-16 06:00,2025-04-16 07:34,94,Late Aircraft,45,Wednesday,April,1
+NG1348,Overland Airways,Abuja,Kano,Abuja-Kano,2025-05-30 15:30,2025-05-30 16:21,51,Ground Handling,55,Friday,May,1
+NG1349,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-26 19:00,2025-05-26 20:03,63,Technical Fault,50,Monday,May,1
+NG1350,United Nigeria,Abuja,Kano,Abuja-Kano,2025-06-14 17:30,2025-06-14 18:28,58,Ground Handling,56,Saturday,June,1
+NG1351,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-20 13:00,2025-05-20 14:57,117,Technical Fault,41,Tuesday,May,1
+NG1352,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-20 19:00,2025-01-20 20:37,97,Late Aircraft,68,Monday,January,1
+NG1353,Ibom Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-18 17:00,2025-01-18 17:01,1,Crew Scheduling,54,Saturday,January,0
+NG1354,Air Peace,Abuja,Kano,Abuja-Kano,2025-06-08 16:30,2025-06-08 17:54,84,Crew Scheduling,45,Sunday,June,1
+NG1355,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-05-22 12:00,2025-05-22 12:02,2,ATC Restriction,58,Thursday,May,0
+NG1356,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-05 14:30,2025-01-05 16:13,103,Late Aircraft,58,Sunday,January,1
+NG1357,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-02-08 09:00,2025-02-08 11:12,132,Crew Scheduling,61,Saturday,February,1
+NG1358,United Nigeria,Abuja,Kano,Abuja-Kano,2025-01-21 11:30,2025-01-21 12:28,58,ATC Restriction,52,Tuesday,January,1
+NG1359,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-03-18 16:00,2025-03-18 17:23,83,Technical Fault,46,Tuesday,March,1
+NG1360,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-04-08 12:30,2025-04-08 12:37,7,Ground Handling,50,Tuesday,April,0
+NG1361,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-01-22 13:30,2025-01-22 14:52,82,Crew Scheduling,48,Wednesday,January,1
+NG1362,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-02-28 09:30,2025-02-28 10:15,45,Ground Handling,63,Friday,February,1
+NG1363,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-18 06:00,2025-06-18 07:58,118,Crew Scheduling,55,Wednesday,June,1
+NG1364,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-06 18:30,2025-02-06 20:28,118,Late Aircraft,49,Thursday,February,1
+NG1365,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-03 15:30,2025-03-03 16:56,86,Technical Fault,50,Monday,March,1
+NG1366,Ibom Air,Lagos,Kano,Lagos-Kano,2025-06-26 17:00,2025-06-26 18:04,64,Technical Fault,96,Thursday,June,1
+NG1367,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-04-22 09:00,2025-04-22 10:41,101,Technical Fault,62,Tuesday,April,1
+NG1368,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-01-08 16:30,2025-01-08 18:10,100,Crew Scheduling,55,Wednesday,January,1
+NG1369,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-22 12:30,2025-05-22 12:53,23,Ground Handling,52,Thursday,May,1
+NG1370,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-03-17 18:00,2025-03-17 19:31,91,Late Aircraft,52,Monday,March,1
+NG1371,Ibom Air,Abuja,Kano,Abuja-Kano,2025-04-08 17:00,2025-04-08 18:34,94,Crew Scheduling,55,Tuesday,April,1
+NG1372,Air Peace,Abuja,Kano,Abuja-Kano,2025-01-24 06:30,2025-01-24 07:47,77,Crew Scheduling,48,Friday,January,1
+NG1373,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-17 12:30,2025-02-17 13:41,71,Technical Fault,53,Monday,February,1
+NG1374,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-01-23 11:00,2025-01-23 12:16,76,Technical Fault,60,Thursday,January,1
+NG1375,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-01-04 10:30,2025-01-04 11:19,49,Ground Handling,47,Saturday,January,1
+NG1376,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-02-13 16:30,2025-02-13 16:51,21,Crew Scheduling,63,Thursday,February,1
+NG1377,Dana Air,Abuja,Kano,Abuja-Kano,2025-05-07 08:00,2025-05-07 08:21,21,Technical Fault,53,Wednesday,May,1
+NG1378,Dana Air,Lagos,Kano,Lagos-Kano,2025-05-04 18:00,2025-05-04 18:46,46,Passenger Boarding,92,Sunday,May,1
+NG1379,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-06-02 15:00,2025-06-02 15:58,58,Ground Handling,49,Monday,June,1
+NG1380,Air Peace,Abuja,Kano,Abuja-Kano,2025-04-12 11:30,2025-04-12 13:12,102,Crew Scheduling,59,Saturday,April,1
+NG1381,United Nigeria,Abuja,Kano,Abuja-Kano,2025-06-16 15:00,2025-06-16 15:38,38,Passenger Boarding,51,Monday,June,1
+NG1382,Dana Air,Lagos,Kano,Lagos-Kano,2025-02-15 12:30,2025-02-15 13:07,37,ATC Restriction,100,Saturday,February,1
+NG1383,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-03-25 12:30,2025-03-25 14:14,104,Crew Scheduling,66,Tuesday,March,1
+NG1384,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-02-21 15:00,2025-02-21 17:01,121,Technical Fault,50,Friday,February,1
+NG1385,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-02-23 13:30,2025-02-23 15:16,106,Technical Fault,47,Sunday,February,1
+NG1386,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-06-22 13:00,2025-06-22 14:21,81,Crew Scheduling,47,Sunday,June,1
+NG1387,Ibom Air,Abuja,Kano,Abuja-Kano,2025-04-19 18:30,2025-04-19 18:39,9,Technical Fault,60,Saturday,April,0
+NG1388,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-17 14:30,2025-05-17 15:39,69,Late Aircraft,66,Saturday,May,1
+NG1389,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-06-02 16:00,2025-06-02 16:13,13,Passenger Boarding,52,Monday,June,0
+NG1390,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-02-12 16:00,2025-02-12 17:12,72,Technical Fault,57,Wednesday,February,1
+NG1391,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-04-21 07:00,2025-04-21 07:12,12,Weather,47,Monday,April,0
+NG1392,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-23 15:00,2025-05-23 16:18,78,Crew Scheduling,69,Friday,May,1
+NG1393,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-06-26 14:00,2025-06-26 14:44,44,Ground Handling,55,Thursday,June,1
+NG1394,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-04-17 20:00,2025-04-17 20:14,14,Passenger Boarding,54,Thursday,April,0
+NG1395,Dana Air,Abuja,Kano,Abuja-Kano,2025-03-29 13:00,2025-03-29 14:06,66,Crew Scheduling,56,Saturday,March,1
+NG1396,Air Peace,Lagos,Kano,Lagos-Kano,2025-04-23 17:30,2025-04-23 18:10,40,Ground Handling,94,Wednesday,April,1
+NG1397,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-01-06 19:30,2025-01-06 20:52,82,Late Aircraft,55,Monday,January,1
+NG1398,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-05-13 08:00,2025-05-13 09:37,97,Crew Scheduling,59,Tuesday,May,1
+NG1399,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-11 08:00,2025-06-11 10:08,128,Crew Scheduling,40,Wednesday,June,1
+NG1400,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-02-20 13:30,2025-02-20 14:19,49,Ground Handling,51,Thursday,February,1
+NG1401,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-06-30 18:00,2025-06-30 19:13,73,Late Aircraft,45,Monday,June,1
+NG1402,Dana Air,Abuja,Kano,Abuja-Kano,2025-02-20 13:00,2025-02-20 13:33,33,ATC Restriction,60,Thursday,February,1
+NG1403,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-02 12:30,2025-06-02 13:45,75,Late Aircraft,66,Monday,June,1
+NG1404,United Nigeria,Abuja,Kano,Abuja-Kano,2025-06-08 08:30,2025-06-08 10:27,117,Technical Fault,47,Sunday,June,1
+NG1405,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-03-22 07:00,2025-03-22 08:06,66,Late Aircraft,56,Saturday,March,1
+NG1406,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-05-11 12:30,2025-05-11 13:46,76,Late Aircraft,57,Sunday,May,1
+NG1407,Ibom Air,Lagos,Kano,Lagos-Kano,2025-05-05 16:00,2025-05-05 17:11,71,Late Aircraft,100,Monday,May,1
+NG1408,Ibom Air,Abuja,Kano,Abuja-Kano,2025-02-17 11:30,2025-02-17 12:49,79,Late Aircraft,56,Monday,February,1
+NG1409,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-02-04 09:30,2025-02-04 11:33,123,Technical Fault,65,Tuesday,February,1
+NG1410,United Nigeria,Lagos,Kano,Lagos-Kano,2025-04-17 17:30,2025-04-17 18:32,62,Late Aircraft,87,Thursday,April,1
+NG1411,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-02-26 10:00,2025-02-26 10:35,35,Ground Handling,64,Wednesday,February,1
+NG1412,United Nigeria,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-05-25 17:30,2025-05-25 18:40,70,Technical Fault,43,Sunday,May,1
+NG1413,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-03-10 18:30,2025-03-10 19:39,69,Late Aircraft,69,Monday,March,1
+NG1414,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-04-19 07:00,2025-04-19 07:38,38,Ground Handling,69,Saturday,April,1
+NG1415,Dana Air,Abuja,Kano,Abuja-Kano,2025-01-23 13:00,2025-01-23 14:39,99,Late Aircraft,51,Thursday,January,1
+NG1416,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-06-26 11:30,2025-06-26 11:51,21,ATC Restriction,44,Thursday,June,1
+NG1417,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-02-22 18:00,2025-02-22 19:12,72,Crew Scheduling,48,Saturday,February,1
+NG1418,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-02-13 11:30,2025-02-13 12:07,37,ATC Restriction,63,Thursday,February,1
+NG1419,Overland Airways,Abuja,Enugu,Abuja-Enugu,2025-06-23 19:00,2025-06-23 19:17,17,Passenger Boarding,53,Monday,June,1
+NG1420,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-06-17 08:00,2025-06-17 09:00,60,ATC Restriction,60,Tuesday,June,1
+NG1421,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-06-23 12:30,2025-06-23 12:48,18,ATC Restriction,48,Monday,June,1
+NG1422,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-04-07 13:00,2025-04-07 14:21,81,Late Aircraft,57,Monday,April,1
+NG1423,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-27 20:30,2025-06-27 22:08,98,Crew Scheduling,65,Friday,June,1
+NG1424,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-24 17:30,2025-01-24 19:22,112,Technical Fault,66,Friday,January,1
+NG1425,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-05-17 12:00,2025-05-17 12:54,54,Ground Handling,55,Saturday,May,1
+NG1426,Dana Air,Abuja,Kano,Abuja-Kano,2025-03-14 11:00,2025-03-14 12:49,109,Crew Scheduling,55,Friday,March,1
+NG1427,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-01-12 07:30,2025-01-12 07:59,29,Passenger Boarding,50,Sunday,January,1
+NG1428,United Nigeria,Lagos,Kano,Lagos-Kano,2025-01-01 12:00,2025-01-01 13:28,88,Late Aircraft,94,Wednesday,January,1
+NG1429,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-24 16:30,2025-01-24 17:14,44,Passenger Boarding,45,Friday,January,1
+NG1430,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-06-10 10:00,2025-06-10 10:54,54,ATC Restriction,52,Tuesday,June,1
+NG1431,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-01-01 09:30,2025-01-01 10:07,37,ATC Restriction,52,Wednesday,January,1
+NG1432,United Nigeria,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-01-03 06:30,2025-01-03 08:27,117,Crew Scheduling,59,Friday,January,1
+NG1433,Air Peace,Lagos,Kano,Lagos-Kano,2025-02-28 12:00,2025-02-28 14:08,128,Late Aircraft,88,Friday,February,1
+NG1434,Dana Air,Abuja,Kano,Abuja-Kano,2025-03-18 08:30,2025-03-18 10:09,99,Late Aircraft,49,Tuesday,March,1
+NG1435,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-05-25 06:00,2025-05-25 07:38,98,Technical Fault,56,Sunday,May,1
+NG1436,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-04-16 15:30,2025-04-16 17:20,110,Late Aircraft,47,Wednesday,April,1
+NG1437,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-02-01 15:30,2025-02-01 16:14,44,Passenger Boarding,60,Saturday,February,1
+NG1438,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-03-05 10:00,2025-03-05 10:31,31,ATC Restriction,49,Wednesday,March,1
+NG1439,Air Peace,Abuja,Enugu,Abuja-Enugu,2025-06-18 20:30,2025-06-18 20:56,26,ATC Restriction,46,Wednesday,June,1
+NG1440,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-03-17 16:00,2025-03-17 17:40,100,Late Aircraft,60,Monday,March,1
+NG1441,Air Peace,Lagos,Kano,Lagos-Kano,2025-03-03 13:00,2025-03-03 14:07,67,Late Aircraft,96,Monday,March,1
+NG1442,Ibom Air,Abuja,Kano,Abuja-Kano,2025-04-10 19:30,2025-04-10 20:16,46,ATC Restriction,50,Thursday,April,1
+NG1443,United Nigeria,Abuja,Enugu,Abuja-Enugu,2025-01-19 06:00,2025-01-19 06:01,1,Weather,46,Sunday,January,0
+NG1444,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-04-12 14:30,2025-04-12 15:50,80,Technical Fault,63,Saturday,April,1
+NG1445,United Nigeria,Lagos,Kano,Lagos-Kano,2025-01-22 16:00,2025-01-22 16:35,35,Ground Handling,94,Wednesday,January,1
+NG1446,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-02-22 18:00,2025-02-22 19:08,68,Crew Scheduling,62,Saturday,February,1
+NG1447,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-03-21 17:30,2025-03-21 19:43,133,Late Aircraft,56,Friday,March,1
+NG1448,Air Peace,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-04-22 07:30,2025-04-22 09:46,136,Late Aircraft,49,Tuesday,April,1
+NG1449,Ibom Air,Lagos,Enugu,Lagos-Enugu,2025-01-31 06:00,2025-01-31 08:04,124,Crew Scheduling,56,Friday,January,1
+NG1450,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-03-08 08:30,2025-03-08 08:46,16,Ground Handling,63,Saturday,March,1
+NG1451,Air Peace,Lagos,Enugu,Lagos-Enugu,2025-01-08 11:30,2025-01-08 12:04,34,ATC Restriction,47,Wednesday,January,1
+NG1452,Overland Airways,Abuja,Kano,Abuja-Kano,2025-06-10 07:30,2025-06-10 08:28,58,ATC Restriction,56,Tuesday,June,1
+NG1453,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-05-26 08:30,2025-05-26 09:26,56,Ground Handling,53,Monday,May,1
+NG1454,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-01 06:00,2025-01-01 06:53,53,Passenger Boarding,51,Wednesday,January,1
+NG1455,Ibom Air,Lagos,Kano,Lagos-Kano,2025-02-15 20:00,2025-02-15 21:10,70,Technical Fault,98,Saturday,February,1
+NG1456,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-05 12:30,2025-03-05 13:04,34,Ground Handling,51,Wednesday,March,1
+NG1457,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-06-22 20:00,2025-06-22 20:22,22,Crew Scheduling,51,Sunday,June,1
+NG1458,Air Peace,Lagos,Kano,Lagos-Kano,2025-04-30 19:30,2025-04-30 21:09,99,Crew Scheduling,95,Wednesday,April,1
+NG1459,Overland Airways,Lagos,Abuja,Lagos-Abuja,2025-04-27 06:30,2025-04-27 07:33,63,Technical Fault,59,Sunday,April,1
+NG1460,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-03-04 13:30,2025-03-04 14:45,75,Crew Scheduling,51,Tuesday,March,1
+NG1461,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-03-04 08:00,2025-03-04 10:45,165,Late Aircraft,52,Tuesday,March,1
+NG1462,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-12 19:00,2025-06-12 19:42,42,Ground Handling,67,Thursday,June,1
+NG1463,Dana Air,Abuja,Enugu,Abuja-Enugu,2025-01-27 09:00,2025-01-27 09:53,53,Passenger Boarding,41,Monday,January,1
+NG1464,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-24 06:00,2025-01-24 09:10,190,Technical Fault,51,Friday,January,1
+NG1465,Air Peace,Lagos,Kano,Lagos-Kano,2025-05-29 07:00,2025-05-29 09:06,126,Late Aircraft,86,Thursday,May,1
+NG1466,Ibom Air,Lagos,Kano,Lagos-Kano,2025-03-02 10:30,2025-03-02 12:18,108,Crew Scheduling,97,Sunday,March,1
+NG1467,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-03-23 13:30,2025-03-23 13:59,29,Late Aircraft,51,Sunday,March,1
+NG1468,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-01-28 08:00,2025-01-28 09:09,69,Crew Scheduling,50,Tuesday,January,1
+NG1469,Air Peace,Lagos,Kano,Lagos-Kano,2025-05-18 11:00,2025-05-18 11:57,57,Passenger Boarding,99,Sunday,May,1
+NG1470,Air Peace,Abuja,Kano,Abuja-Kano,2025-01-24 08:30,2025-01-24 10:47,137,Technical Fault,46,Friday,January,1
+NG1471,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-02-07 07:00,2025-02-07 08:56,116,Late Aircraft,49,Friday,February,1
+NG1472,Ibom Air,Abuja,Kano,Abuja-Kano,2025-01-08 12:30,2025-01-08 13:41,71,Technical Fault,52,Wednesday,January,1
+NG1473,United Nigeria,Lagos,Abuja,Lagos-Abuja,2025-01-27 18:00,2025-01-27 18:15,15,Late Aircraft,51,Monday,January,1
+NG1474,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-02-03 09:30,2025-02-03 10:17,47,ATC Restriction,42,Monday,February,1
+NG1475,Overland Airways,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-03-08 20:00,2025-03-08 20:02,2,Late Aircraft,61,Saturday,March,0
+NG1476,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-02-02 07:30,2025-02-02 08:07,37,Passenger Boarding,46,Sunday,February,1
+NG1477,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-04-21 19:30,2025-04-21 20:33,63,Late Aircraft,52,Monday,April,1
+NG1478,United Nigeria,Lagos,Enugu,Lagos-Enugu,2025-02-14 11:00,2025-02-14 13:11,131,Crew Scheduling,53,Friday,February,1
+NG1479,Ibom Air,Lagos,Kano,Lagos-Kano,2025-01-09 15:00,2025-01-09 16:22,82,Crew Scheduling,100,Thursday,January,1
+NG1480,Overland Airways,Lagos,Kano,Lagos-Kano,2025-05-03 06:00,2025-05-03 07:19,79,Late Aircraft,98,Saturday,May,1
+NG1481,Overland Airways,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-05 16:00,2025-03-05 16:48,48,ATC Restriction,51,Wednesday,March,1
+NG1482,Overland Airways,Lagos,Kano,Lagos-Kano,2025-05-05 11:30,2025-05-05 12:19,49,Passenger Boarding,90,Monday,May,1
+NG1483,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-06-02 09:00,2025-06-02 11:31,151,Late Aircraft,65,Monday,June,1
+NG1484,Dana Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-30 09:00,2025-05-30 09:29,29,Ground Handling,62,Friday,May,1
+NG1485,Overland Airways,Abuja,Kano,Abuja-Kano,2025-01-15 18:00,2025-01-15 19:13,73,Crew Scheduling,56,Wednesday,January,1
+NG1486,Ibom Air,Abuja,Enugu,Abuja-Enugu,2025-02-15 09:30,2025-02-15 11:13,103,Technical Fault,51,Saturday,February,1
+NG1487,Air Peace,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-06-30 17:30,2025-06-30 18:42,72,Technical Fault,59,Monday,June,1
+NG1488,Ibom Air,Abuja,Port Harcourt,Abuja-Port Harcourt,2025-05-07 14:30,2025-05-07 14:52,22,Technical Fault,56,Wednesday,May,1
+NG1489,Air Peace,Lagos,Abuja,Lagos-Abuja,2025-03-01 15:00,2025-03-01 15:02,2,ATC Restriction,65,Saturday,March,0
+NG1490,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-06-07 09:00,2025-06-07 10:14,74,Crew Scheduling,51,Saturday,June,1
+NG1491,Ibom Air,Lagos,Abuja,Lagos-Abuja,2025-05-31 17:00,2025-05-31 18:39,99,Late Aircraft,61,Saturday,May,1
+NG1492,Dana Air,Lagos,Abuja,Lagos-Abuja,2025-06-30 16:30,2025-06-30 17:45,75,Late Aircraft,60,Monday,June,1
+NG1493,Dana Air,Abuja,Kano,Abuja-Kano,2025-02-04 08:30,2025-02-04 10:11,101,Technical Fault,60,Tuesday,February,1
+NG1494,Dana Air,Lagos,Enugu,Lagos-Enugu,2025-02-14 17:30,2025-02-14 18:29,59,ATC Restriction,50,Friday,February,1
+NG1495,Dana Air,Lagos,Kano,Lagos-Kano,2025-06-26 10:00,2025-06-26 10:22,22,Ground Handling,85,Thursday,June,1
+NG1496,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-04-11 19:00,2025-04-11 19:52,52,Passenger Boarding,52,Friday,April,1
+NG1497,Overland Airways,Lagos,Enugu,Lagos-Enugu,2025-01-27 20:30,2025-01-27 20:48,18,Weather,47,Monday,January,1
+NG1498,Dana Air,Lagos,Port Harcourt,Lagos-Port Harcourt,2025-03-23 08:00,2025-03-23 10:45,165,Technical Fault,50,Sunday,March,1
+NG1499,Air Peace,Lagos,Kano,Lagos-Kano,2025-03-09 09:00,2025-03-09 10:52,112,Crew Scheduling,93,Sunday,March,1
